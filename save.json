@@ -1,0 +1,16 @@
+{
+  "current_room": "generator",
+  "battery": 70,
+  "health": 100,
+  "batteries": 0,
+  "has_note": false,
+  "storage_batteries": 2,
+  "command_note": true,
+  "active": [],
+  "log": [
+    "> go living",
+    "Вы перешли в комнату: living. (Заряд: 90%)",
+    "> go generator",
+    "Вы перешли в комнату: generator. (Заряд: 80%)"
+  ]
+}
